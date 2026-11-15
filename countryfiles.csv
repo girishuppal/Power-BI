@@ -1,0 +1,53 @@
+Sales Region,Country/Region,Country/Region ID
+"Africa & Asia","China",10
+"Africa & Asia","Hong Kong SAR",19
+"Africa & Asia","India",21
+"Africa & Asia","Israel",23
+"Africa & Asia","Japan",25
+"Africa & Asia","Malaysia",26
+"Africa & Asia","Mena",27
+"Africa & Asia","Pakistan",31
+"Africa & Asia","Russia",37
+"Africa & Asia","Saudi Arabia",38
+"Africa & Asia","Singapore",39
+"Africa & Asia","South African Republic",42
+"Africa & Asia","South Korea",43
+"Africa & Asia","Taiwan",47
+"Africa & Asia","Thailand",48
+"Africa & Asia","Turkey",49
+"Aus and NZ","New Zeland",2
+"Canada","Canada",7
+"Europe","Austria",3
+"Europe","Belgium",4
+"Europe","Bosnia",5
+"Europe","Croatia",12
+"Europe","Czech Republic",13
+"Europe","Denmark",14
+"Europe","Finland",16
+"Europe","France",17
+"Europe","Germany",18
+"Europe","Hungary",20
+"Europe","Ireland",22
+"Europe","Italy",24
+"Europe","Netherlands",29
+"Europe","Norway",30
+"Europe","Poland",33
+"Europe","Portugal",34
+"Europe","Romania",36
+"Europe","Slovakia",40
+"Europe","Slovenia",41
+"Europe","Spain",44
+"Europe","Sweden",45
+"Europe","Switzerland",46
+"Europe","United Kingdom",51
+"Latin America","Argentina",1
+"Latin America","Brazil",6
+"Latin America","Central America",8
+"Latin America","Chile",9
+"Latin America","Colombia",11
+"Latin America","Ecuador",15
+"Latin America","Mexico",28
+"Latin America","Peru",32
+"Latin America","Venezuela",52
+"USA","Puerto Rico",35
+"USA","USA",50
