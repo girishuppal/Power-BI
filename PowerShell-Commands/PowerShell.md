@@ -1,17 +1,17 @@
 # PowerShell Commands
 ---
 
-> Install and Configure <br/>
-`Install-Module -Name MicrosoftPowerBIMgmt`
+> Install or Update <br/>
+`Install-Module -Name MicrosoftPowerBIMgmt` <br/>
 `Update-Module -Name MicrosoftPowerBIMgmt`
 
 > Install separately<br/>
-`Install-Module -Name MicrosoftPowerBIMgmt.Workspaces`
-`Install-Module -Name MicrosoftPowerBIMgmt.Admin`
-`Install-Module -Name MicrosoftPowerBIMgmt.Capacities`
-`Install-Module -Name MicrosoftPowerBIMgmt.Data Module`
-`Install-Module -Name MicrosoftPowerBIMgmt.Profile`
-`Install-Module -Name MicrosoftPowerBIMgmt.Reports`
+`Install-Module -Name MicrosoftPowerBIMgmt.Workspaces`<br/>
+`Install-Module -Name MicrosoftPowerBIMgmt.Admin`<br/>
+`Install-Module -Name MicrosoftPowerBIMgmt.Capacities`<br/>
+`Install-Module -Name MicrosoftPowerBIMgmt.Data Module`<br/>
+`Install-Module -Name MicrosoftPowerBIMgmt.Profile`<br/>
+`Install-Module -Name MicrosoftPowerBIMgmt.Reports`<br/>
 
 > Get List of modules<br/>
 `Get-Module MicrosoftPowerBIMgmt* -ListAvailable`
@@ -20,9 +20,9 @@
 `Get-Module MicrosoftPowerBIMgmt* -ListAvailable | Uninstall-Module -Force`
 
 > Authenticate to Power BI Service<br/>
-`Connect-PowerBIServiceAccount`   
-`Login-PowerBIServiceAccount`
-`Login-PowerBI`
+`Connect-PowerBIServiceAccount`  <br/> 
+`Login-PowerBIServiceAccount`<br/>
+`Login-PowerBI`<br/>
 
 > Disconnect Power BI Service
 `Disconnect-PowerBIServiceAccount`
@@ -63,7 +63,7 @@
 `Get-PowerBIImport`
 
 > Create new Report
-`New-PowerBIReport -Path 'C:\girish\code\power-bi\pbi-demo-001\Alpha.pbix' -Name 'Giri Report'`
+`New-PowerBIReport -Path 'C:\girish\code\power-bi\pbi-demo-001\Alpha.pbix' -Name 'Giri Report'`<br/>
 
 `New-PowerBIReport -Path 'C:\girish\code\power-bi\pbi-demo-001\Alpha.pbix' -Name 'New Report' -WorkspaceId 7b27d839-e34c-4645-8880-b82f380d66cf`
 
