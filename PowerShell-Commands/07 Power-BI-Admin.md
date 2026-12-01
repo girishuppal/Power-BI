@@ -1,6 +1,5 @@
 ## Power BI Admin related commands
 
-
 `Add-PowerBIEncryptionKey` <br/>
 
 `Get-PowerBIActivityEvent` <br/>

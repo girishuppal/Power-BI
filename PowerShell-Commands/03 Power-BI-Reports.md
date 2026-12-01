@@ -1,6 +1,5 @@
 ## Power BI Reports related commands
 
-
 `Copy-PowerBIReport` <br/>
 
 `Copy-PowerBITile` <br/>

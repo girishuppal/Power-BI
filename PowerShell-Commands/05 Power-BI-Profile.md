@@ -1,6 +1,5 @@
 ## Power BI Profile related commands
 
-
 `Connect-PowerBIServiceAccount` <br/>
 
 `Disconnect-PowerBIServiceAccount` <br/>

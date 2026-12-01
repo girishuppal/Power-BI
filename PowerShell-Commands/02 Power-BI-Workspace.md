@@ -1,6 +1,5 @@
 ## Power BI Workspace related commands
 
-
 > Get Power BI Workspace list <br/>
 `Get-PowerBIWorkspace`
 
@@ -14,10 +13,15 @@
 `Get-PowerBIWorkspace -Scope Organization -All`
 
 `Add-PowerBIWorkspaceUser` <br/>
+
 `Get-PowerBIWorkspaceMigrationStatus` <br/>
+
 `New-PowerBIWorkspace` <br/>
+
 `Remove-PowerBIWorkspaceUser` <br/>
+
 `Restore-PowerBIWorkspace` <br/>
+
 `Set-PowerBIWorkspace` <br/>
 
 
