@@ -2,9 +2,12 @@
 
 > [!NOTE]
 > - DAX is Data Analysis Expression
+> - Language to build your own calculations on top of data model
 > - DAX Comment two slashes `//`
 > - DAX is formula expression language
 > - DAX is used in Power BI, Power Pivot (Excel), Analysis Services
+> - DAX Input `value` `column` `table`
+> - DAX Output `value` `table`
 > - A calculated column is calculated one row at a time.
 > Aggregate Functions - Functions that operates on a set of values and return a single value as a result (SUM, AVERAGE, MAX etc)
 
@@ -17,12 +20,4 @@
 
 
 
-> [!WARNING]
-
-> [!CAUTION]
-
-> [!TIP]
-
-> [!IMPORTANT]
-
-> [!NOTE]
+`!WARNING` `!CAUTION]` `[!TIP]` `[!IMPORTANT]` `[!NOTE]`
