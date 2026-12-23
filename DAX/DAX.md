@@ -8,6 +8,10 @@
 > - DAX is used in Power BI, Power Pivot (Excel), Analysis Services
 > - DAX Input `value` `column` `table`
 > - DAX Output `value` `table`
+> - DAX Types
+>   - Persisting - `Calculated Columns` `Calculated Table`
+>   - On the fly - `measures`
+> - A measure is just a formula. Nothing is stored
 > - A calculated column is calculated one row at a time.
 > Aggregate Functions - Functions that operates on a set of values and return a single value as a result (SUM, AVERAGE, MAX etc)
 
